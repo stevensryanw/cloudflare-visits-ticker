@@ -169,3 +169,7 @@ pio run -e ticker -t upload --upload-port YOUR_PORT
 | [Worker template](https://github.com/stevensryanw/visits-ticker-template) | The Cloudflare side |
 
 Uses [LVGL](https://github.com/lvgl/lvgl), [ArduinoJson](https://github.com/bblanchon/ArduinoJson), [LilyGo-AMOLED-Series](https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series), [SensorLib](https://github.com/lewisxhe/SensorLib) and [Arduino-ESP32](https://github.com/espressif/arduino-esp32). Their licenses are in [THIRD_PARTY.md](THIRD_PARTY.md). This is an independent project, not affiliated with Cloudflare or LilyGO.
+
+## License
+
+[MIT](LICENSE): build it, change it, share it. That covers the code, the case and the docs. The libraries keep [their own licenses](THIRD_PARTY.md).
