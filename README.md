@@ -14,7 +14,7 @@ The ticker sits on your desk and sleeps. Tap it and about a second later you hav
 - **Set up from your phone.** Scan a code, join your Wi-Fi, click *Deploy to Cloudflare*, tick your sites.
 - **Yours all the way down.** The numbers go from your Cloudflare account to your Worker to your desk. No third party sees them.
 
-![The ticker sliding through sites and views](images/demo.gif)
+![The ticker sliding through sites and views](images/demo.webp)
 
 ![The ticker from the other side, on its 7-day view](images/side.jpg)
 
@@ -32,10 +32,13 @@ Blue is visits. Yellow is requests from 18 known AI crawlers. Each has its chang
 
 | Part | Notes |
 |---|---|
-| **[LilyGO T-Display-S3 AMOLED, 1.91"](https://www.lilygo.cc/products/t-display-s3-amoled)** | The **non-touch V1.0** board, marked **H619**, without soldered pins. LilyGO sells similar-looking boards, so check the model before you order. |
-| **[Rokland 3.7 V LiPo, Micro JST 1.25 plug](https://store.rokland.com/products/3-7v-1100mah-lithium-rechargeable-battery-1s-1c-lipo-battery-with-protection-board-with-micro-jst-1-25-plug)** | Choose **4000** mAh in the menu. Optional: it also runs on USB-C alone. |
+| **[LilyGO T-Display-S3 AMOLED, 1.91"](https://lilygo.cc/products/t-display-s3-amoled?variant=42837728526517)** | Choose **V1.0 Non-Soldered Pin [H619]**. The link selects it for you, but check before you order, because the V2.0 and touch boards look alike. |
+| **[Rokland 3.7 V LiPo, Micro JST 1.25 plug](https://store.rokland.com/products/3-7v-1100mah-lithium-rechargeable-battery-1s-1c-lipo-battery-with-protection-board-with-micro-jst-1-25-plug?variant=43264927694931)** | The **4000 mAh** one. Check that it's selected. Optional: it also runs on USB-C alone. |
 | **Printed case** | About 50 g of filament and 1 h 45 min on a Bambu X1C. No supports. |
-| **2 × M3 × 8 mm screws, 4 rubber feet (8 mm), thin double-sided tape** | Don't use longer screws: they could reach the battery. |
+| **2 × M3 × 8 mm screws**, [button head](https://www.mcmaster.com/94500A222) or pan head | Use exactly 8 mm: longer ones could reach the battery. |
+| **2 × M3 heat-set inserts**, 4 mm long, for a 4 mm hole | Optional. The case comes in [two versions](docs/build.md#screws-inserts-and-feet): one where the screws grip the plastic, and one with threaded inserts. |
+| **4 × stick-on rubber feet, 8 mm wide and about 2 mm high** | For example [3M Bumpon SJ5302](https://www.digikey.com/en/products/detail/3m/SJ5302-BLISTERPACK/7243455). Any "8 mm clear cabinet door bumpers" from a hardware store will do. |
+| **Thin double-sided tape** | Two strips, to stop the battery sliding |
 | **Multimeter and small screwdriver** | The multimeter isn't optional if you fit a battery. |
 | **A Cloudflare account with a site on it, and a free GitHub or GitLab account** | Cloudflare keeps your copy of the Worker's code there. |
 
@@ -164,7 +167,7 @@ pio run -e ticker -t upload --upload-port YOUR_PORT
 | Folder | What's in it |
 |---|---|
 | [`firmware/`](firmware) | The display's software and tests. `ticker-battery` is the version for a fitted battery, and `hwtest` checks a new board. |
-| [`case/`](case) | STLs, and a ready-made Bambu Studio project |
+| [`case/`](case) | STLs for both versions, and a ready-made Bambu Studio project for the one without inserts |
 | [`docs/build.md`](docs/build.md) | Printing, battery checks and assembly |
 | [Worker template](https://github.com/stevensryanw/visits-ticker-template) | The Cloudflare side |
 
