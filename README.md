@@ -2,7 +2,7 @@
 
 **A tiny AMOLED desk display for your websites: real visits, AI crawlers, and which way both are heading.**
 
-![The ticker on a desk, showing visits and AI bot requests for all sites](images/hero.jpg)
+![The ticker on a desk, showing visits and AI bot requests for all sites](images/ticker-front.jpg)
 
 You could open the Cloudflare dashboard, pick a site, find the analytics tab, change the date range, and do it all again for the next site.
 
@@ -16,7 +16,7 @@ The ticker sits on your desk and sleeps. Tap it and about a second later you hav
 
 ![The ticker sliding through sites and views](images/demo.webp)
 
-![The ticker from the other side, on its 7-day view](images/side.jpg)
+![The ticker from the other side, on its 7-day view](images/ticker-side.jpg)
 
 <sub>Pictures are renders of the actual case files with the actual screen output. The websites and numbers are made up. Nobody has a noodle site doing this well.</sub>
 

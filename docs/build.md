@@ -2,7 +2,7 @@
 
 Get the bare board working over USB-C first. See the [README](../README.md#build-it).
 
-![The five printed parts](../images/parts.jpg)
+![The five printed parts](../images/case-parts.jpg)
 
 > [!NOTE]
 > The case has not been test-printed yet. Its size comes from LilyGO's CAD files and photos, so some heights at the back of the board are estimates.
